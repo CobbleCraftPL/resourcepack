@@ -1,12 +1,12 @@
 {
-    "name": "cobblecraft_halloween:przewodniczka",
+    "name": "cobblecraft_zima:etap_2",
     "order": 0,
     "variations": [
         {
             "aspects": [],
             "poser": "cobblemon:standard",
             "model": "cobblemon:alex.geo",
-            "texture": "cobblecraft_halloween:textures/npcs/przewodniczka.png",
+            "texture": "cobblecraft_zima:textures/npcs/etap_2.png",
             "layers": []
         }
     ]

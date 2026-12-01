@@ -100,29 +100,21 @@
 				"hash": "682728e61fe9922873ca45d45f3cee85d499add0",
 				"size": 95
 			},
-			"assets/cobblecraft_halloween/bedrock/npcs/variations/etap_2.json": {
-				"hash": "43819bd00b8febb66b39a7f7060247acf798d120",
-				"size": 320
+			"assets/cobblecraft_zima/bedrock/npcs/variations/etap_2.json": {
+				"hash": "4c2804cf4fac925e1e07c160507870069b275ae9",
+				"size": 310
 			},
-			"assets/cobblecraft_halloween/bedrock/npcs/variations/etap_3.json": {
-				"hash": "d3f8d6a784d3acfe5242faa90db0d194da8900bc",
-				"size": 321
+			"assets/cobblecraft_zima/bedrock/npcs/variations/etap_3.json": {
+				"hash": "cd848acd1201097cb7c8c2ac6299b196dedd7a82",
+				"size": 311
 			},
-			"assets/cobblecraft_halloween/bedrock/npcs/variations/przewodniczka.json": {
-				"hash": "6f3bd2cc7a89f5f4760a1a680ea535fa1d6c7707",
-				"size": 334
+			"assets/cobblecraft_zima/textures/npcs/etap_2.png": {
+				"hash": "2e63e96503560722eea5370a2b6e511b6af7c356",
+				"size": 3415
 			},
-			"assets/cobblecraft_halloween/textures/npcs/etap_2.png": {
-				"hash": "8eec8880038693d73a81fa07bddb6509b0d0d092",
-				"size": 2557
-			},
-			"assets/cobblecraft_halloween/textures/npcs/etap_3.png": {
-				"hash": "06350620f2cb0a75f6604302c415084af0ad5a1b",
-				"size": 3086
-			},
-			"assets/cobblecraft_halloween/textures/npcs/przewodniczka.png": {
-				"hash": "7effc18101fb5e0bc8a5266ce3f5bc72def04cc0",
-				"size": 3882
+			"assets/cobblecraft_zima/textures/npcs/etap_3.png": {
+				"hash": "1155c6d61237727fe02093840ae771f78c70cd20",
+				"size": 1004
 			},
 			"assets/cobblefishing/font/minigame.json": {
 				"hash": "d6b9fbacd26553a7511c75cf042b9115a7c79c9f",
