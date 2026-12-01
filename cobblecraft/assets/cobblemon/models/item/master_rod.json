@@ -1,0 +1,27 @@
+{
+  "parent": "item/handheld_rod",
+  "textures": {
+    "layer0": "cobblemon:item/fishing/master_rod"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "cast": 1
+      },
+      "model": "cobblemon:item/master_rod_cast"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7303
+      },
+      "model": "cobblecraft:item/skiny_wedek/lodowy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7303,
+        "cast": 1
+      },
+      "model": "cobblecraft:item/skiny_wedek/lodowy_cast"
+    }
+  ]
+}

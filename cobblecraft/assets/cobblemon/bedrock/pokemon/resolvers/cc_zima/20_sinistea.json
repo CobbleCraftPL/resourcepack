@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:sinistea",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:sinistea",
+      "model": "cobblemon:sinistea_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/sinistea_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:sinistea_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/sinistea_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:sinistea"
+    },
+    {
+      "aspects": [
+        "sinistea-cc_zima"
+      ],
+      "poser": "cobblemon:sinistea",
+      "model": "cobblemon:sinistea_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/sinistea_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "sinistea-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:sinistea_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/sinistea_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:sinistea"
+    }
+  ]
+}

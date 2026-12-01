@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:falinks",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:falinks",
+      "model": "cobblemon:falinks_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/falinks_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:falinks_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/falinks_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:falinks"
+    },
+    {
+      "aspects": [
+        "falinks-cc_zima"
+      ],
+      "poser": "cobblemon:falinks",
+      "model": "cobblemon:falinks_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/falinks_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "falinks-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:falinks_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/falinks_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:falinks"
+    }
+  ]
+}

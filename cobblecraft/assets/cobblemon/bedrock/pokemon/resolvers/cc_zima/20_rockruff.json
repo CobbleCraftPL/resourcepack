@@ -1,0 +1,68 @@
+{
+  "species": "cobblemon:rockruff",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:rockruff",
+      "model": "cobblemon:rockruff_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:rockruff_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas_emissive.png",
+          "emissive": true
+        }
+      ],
+      "poser": "cobblemon:rockruff"
+    },
+    {
+      "aspects": [
+        "rockruff-cc_zima"
+      ],
+      "poser": "cobblemon:rockruff",
+      "model": "cobblemon:rockruff_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "rockruff-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:rockruff_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/rockruff_christmas_emissive.png",
+          "emissive": true
+        }
+      ],
+      "poser": "cobblemon:rockruff"
+    }
+  ]
+}

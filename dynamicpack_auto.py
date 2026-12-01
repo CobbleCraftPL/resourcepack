@@ -33,6 +33,7 @@ convert_line_ending_rules = {
     ".png": False,
     ".jpg": False,
     ".jpeg": False,
+    ".ogg": False,
     ".txt": True,
     ".mcmeta": True,
     ".json": True,
@@ -259,7 +260,8 @@ def remake_content(file, ask_subdir=True):
 
 
         print(f"File {e} updated!")
-        content["files"][e.replace(prefix + "/", "").replace(" ", "%20")] = {
+        rel = e[len(prefix) + 1:] if prefix and e.startswith(prefix + "/") else e
+        content["files"][rel.replace(" ", "%20")] = {
             "hash": calc_sha1_hash(e),
             "size": os.path.getsize(e)
         }

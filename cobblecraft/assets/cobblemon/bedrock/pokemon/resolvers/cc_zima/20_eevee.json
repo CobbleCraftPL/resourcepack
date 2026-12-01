@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:eevee",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:eevee",
+      "model": "cobblemon:eevee_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/eevee_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:eevee_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/eevee_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:eevee"
+    },
+    {
+      "aspects": [
+        "eevee-cc_zima"
+      ],
+      "poser": "cobblemon:eevee",
+      "model": "cobblemon:eevee_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/eevee_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "eevee-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:eevee_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/eevee_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:eevee"
+    }
+  ]
+}

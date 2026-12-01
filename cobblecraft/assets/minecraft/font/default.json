@@ -34,6 +34,8 @@
     { "type": "bitmap", "file": "rangi:font/lider_steel.png", "ascent": 9, "height": 10, "chars": ["\uE020"] },
     { "type": "bitmap", "file": "rangi:font/lider_water.png", "ascent": 9, "height": 10, "chars": ["\uE021"] },
     { "type": "bitmap", "file": "rangi:font/duszek.png", "ascent": 9, "height": 10, "chars": ["\uE022"] },
+    { "type": "bitmap", "file": "rangi:font/balwan.png", "ascent": 9, "height": 10, "chars": ["\uE023"] },
+    { "type": "bitmap", "file": "rangi:font/grinch.png", "ascent": 9, "height": 10, "chars": ["\uE024"] },
     { "type": "bitmap", "file": "waluta:font/cobblecoins.png", "ascent": 8, "height": 9, "chars": ["\uE500"] },
     { "type": "bitmap", "file": "waluta:font/dollar.png", "ascent": 8, "height": 9, "chars": ["\uE501"] },
     { "type": "bitmap", "file": "waluta:font/eventcoins.png", "ascent": 8, "height": 9, "chars": ["\uE502"] },

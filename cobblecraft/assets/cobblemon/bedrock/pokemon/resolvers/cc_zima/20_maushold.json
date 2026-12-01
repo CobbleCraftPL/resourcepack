@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:maushold",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:maushold_four",
+      "model": "cobblemon:maushold_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/maushold_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:maushold_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/maushold_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:maushold_four"
+    },
+    {
+      "aspects": [
+        "maushold-cc_zima"
+      ],
+      "poser": "cobblemon:maushold_four",
+      "model": "cobblemon:maushold_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/maushold_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "maushold-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:maushold_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/maushold_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:maushold_four"
+    }
+  ]
+}

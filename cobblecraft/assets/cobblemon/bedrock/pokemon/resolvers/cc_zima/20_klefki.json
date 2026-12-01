@@ -1,0 +1,68 @@
+{
+  "species": "cobblemon:klefki",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:klefki_christmas",
+      "model": "cobblemon:klefki_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:klefki_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas_emissive_shiny.png",
+          "emissive": true
+        }
+      ],
+      "poser": "cobblemon:klefki_christmas"
+    },
+    {
+      "aspects": [
+        "klefki-cc_zima"
+      ],
+      "poser": "cobblemon:klefki_christmas",
+      "model": "cobblemon:klefki_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas_emissive.png",
+          "emissive": true
+        }
+      ]
+    },
+    {
+      "aspects": [
+        "klefki-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:klefki_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas_shiny.png",
+      "layers": [
+        {
+          "name": "glow",
+          "texture": "cobblemon:textures/pokemon/cc_zima/klefki_christmas_emissive_shiny.png",
+          "emissive": true
+        }
+      ],
+      "poser": "cobblemon:klefki_christmas"
+    }
+  ]
+}

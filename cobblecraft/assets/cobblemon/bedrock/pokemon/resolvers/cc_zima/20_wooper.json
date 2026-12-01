@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:wooper",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:wooper",
+      "model": "cobblemon:wooper_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/wooper_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:wooper_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/wooper_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:wooper"
+    },
+    {
+      "aspects": [
+        "wooper-cc_zima"
+      ],
+      "poser": "cobblemon:wooper",
+      "model": "cobblemon:wooper_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/wooper_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "wooper-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:wooper_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/wooper_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:wooper"
+    }
+  ]
+}

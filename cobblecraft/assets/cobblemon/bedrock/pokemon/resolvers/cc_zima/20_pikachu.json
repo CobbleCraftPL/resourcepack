@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:pikachu",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:pikachu",
+      "model": "cobblemon:pikachu_snowday.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/pikachu_snowday.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:pikachu_snowday.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/pikachu_snowday_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:pikachu"
+    },
+    {
+      "aspects": [
+        "pikachu-cc_zima"
+      ],
+      "poser": "cobblemon:pikachu",
+      "model": "cobblemon:pikachu_snowday.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/pikachu_snowday.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "pikachu-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:pikachu_snowday.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/pikachu_snowday_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:pikachu"
+    }
+  ]
+}

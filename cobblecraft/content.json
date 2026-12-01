@@ -40,6 +40,58 @@
 				"hash": "3da168a6c7eb2fcf8438d6d7d6e4ac69ec7c0963",
 				"size": 2032
 			},
+			"assets/cobblecraft/models/item/skiny_wedek/cukierkowy.json": {
+				"hash": "7259124dc750b657250c82682c920c7ba197a906",
+				"size": 123
+			},
+			"assets/cobblecraft/models/item/skiny_wedek/cukierkowy_cast.json": {
+				"hash": "33e9cf1209063b6ac05ab7a06c180282607ca2b3",
+				"size": 128
+			},
+			"assets/cobblecraft/models/item/skiny_wedek/lodowy.json": {
+				"hash": "72beca51bdaab5a0aaeca27aa418d81b3b88f245",
+				"size": 119
+			},
+			"assets/cobblecraft/models/item/skiny_wedek/lodowy_cast.json": {
+				"hash": "8258529a38d4926198ae9092a574bc55a19f4568",
+				"size": 124
+			},
+			"assets/cobblecraft/models/item/skiny_wedek/papier.json": {
+				"hash": "4e88e1372f26424bec240d7747347b6d352e7643",
+				"size": 101
+			},
+			"assets/cobblecraft/models/item/skiny_wedek/prestizowy_cukierkowy.json": {
+				"hash": "7a18ad2bd4d02b87adf07474a764e4e3374c4196",
+				"size": 134
+			},
+			"assets/cobblecraft/models/item/skiny_wedek/prestizowy_cukierkowy_cast.json": {
+				"hash": "5a5747dad7ad1637fafa59a93813858a91f3cd56",
+				"size": 139
+			},
+			"assets/cobblecraft/textures/item/skiny_wedek/cukierkowy.png": {
+				"hash": "f5a4fe7979e7783ad390eadce627e9593c28b829",
+				"size": 429
+			},
+			"assets/cobblecraft/textures/item/skiny_wedek/cukierkowy_cast.png": {
+				"hash": "0cdff863b45beccf8779ca1a78bbe4a2805d5ff6",
+				"size": 328
+			},
+			"assets/cobblecraft/textures/item/skiny_wedek/lodowy.png": {
+				"hash": "58290830ccd9f618d33c7c30ca54415218775f63",
+				"size": 501
+			},
+			"assets/cobblecraft/textures/item/skiny_wedek/lodowy_cast.png": {
+				"hash": "fe42c9cfaca3cd357a2359f4f0f5446d6d83b944",
+				"size": 436
+			},
+			"assets/cobblecraft/textures/item/skiny_wedek/prestizowy_cukierkowy.png": {
+				"hash": "2dcd8f21d7d45fc604659effdf7db4acb5af400a",
+				"size": 405
+			},
+			"assets/cobblecraft/textures/item/skiny_wedek/prestizowy_cukierkowy_cast.png": {
+				"hash": "642cfdac6fb2dfe5d08bc48fe31b744441e4feb1",
+				"size": 332
+			},
 			"assets/cobblecraftadditions/textures/item/badge/psychic.png": {
 				"hash": "ab610e1ee938035115b60f1f5c5deea8410035d2",
 				"size": 7154
@@ -256,6 +308,10 @@
 				"hash": "828b12c4a75aac568215ae7424c3ab54e9a8aab4",
 				"size": 114647
 			},
+			"assets/cobblemon/bedrock/pokemon/animations/cc_zima/klefki_christmas.animation.json": {
+				"hash": "1f6f4927db5ebf98f6a89a17effd9a11e48e8369",
+				"size": 38630
+			},
 			"assets/cobblemon/bedrock/pokemon/animations/haxorus_dragon/haxorus_dragon.animation.json": {
 				"hash": "87c817d732919e211b461760e4e064cad6ed3b83",
 				"size": 42683
@@ -444,6 +500,46 @@
 				"hash": "cf6d871cc91e20a83c3a98b7d6e8b0d97a4f7ce6",
 				"size": 66219
 			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/eevee_christmas.geo.json": {
+				"hash": "3d6f4646f16f119d96d675c47a53a23817f9b644",
+				"size": 25140
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/falinks_christmas.geo.json": {
+				"hash": "75ec1662691a527ebbf01247dff6c84c75938097",
+				"size": 61753
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/goomy_christmas.geo.json": {
+				"hash": "685bbfb0d28a6441f7b5b0ac3a7dfb2a59c5be32",
+				"size": 6209
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/klefki_christmas.geo.json": {
+				"hash": "f668d84ebe0fd8e2d92eec4c8c3075c382ad4303",
+				"size": 9886
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/maushold_christmas.geo.json": {
+				"hash": "c6deba2502905f328244fa98f334534b45dd46e8",
+				"size": 15659
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/pikachu_snowday.geo.json": {
+				"hash": "7be57f8eb1db9e8763a20e4043643c0b9db7ce8a",
+				"size": 20480
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/piplup_christmas.geo.json": {
+				"hash": "68f9566cd4a462c41f3f99da691e3a5f641c3931",
+				"size": 16473
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/rockruff_christmas.geo.json": {
+				"hash": "7516adadad4db09e3c87b46184eed969d5dd4145",
+				"size": 27296
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/sinistea_christmas.geo.json": {
+				"hash": "e8473a9043b4f0ad3e79d0b7f36d959ce528f30c",
+				"size": 17708
+			},
+			"assets/cobblemon/bedrock/pokemon/models/cc_zima/wooper_christmas.geo.json": {
+				"hash": "e15c1d282e2bbb412b9a41ef29aac89d43d79ea3",
+				"size": 7028
+			},
 			"assets/cobblemon/bedrock/pokemon/models/rowlet_costume/pikachu_rowlet_poncho.geo.json": {
 				"hash": "2e8259ab6bec5a7490d67b54216e1626660586f0",
 				"size": 50340
@@ -551,6 +647,10 @@
 			"assets/cobblemon/bedrock/pokemon/posers/0908_meowscarada/meowscaradafnaf2.json": {
 				"hash": "79a5bd0cd0d2b847fd3201b5938e15ee161b8891",
 				"size": 1309
+			},
+			"assets/cobblemon/bedrock/pokemon/posers/cc_zima/klefki_christmas.json": {
+				"hash": "5f10d6cb922cee5471c237361ed8fdbe44c690a8",
+				"size": 1538
 			},
 			"assets/cobblemon/bedrock/pokemon/posers/haxorus_dragon/haxorus_dragon.json": {
 				"hash": "0c117de9d632362adb0260cc8373e8f1efbab99d",
@@ -688,6 +788,46 @@
 				"hash": "a8363aca43141896a553605df54dd41d9c9b8b33",
 				"size": 576
 			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_eevee.json": {
+				"hash": "51a20a4920f7c185616019dcd93d45052c6b7bf7",
+				"size": 1069
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_falinks.json": {
+				"hash": "7d3a5224d2c316d180571f3afd22b12d245f0f6c",
+				"size": 1099
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_goomy.json": {
+				"hash": "9255e478b0c28868cc8960933bc310a0bf1482b8",
+				"size": 1069
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_klefki.json": {
+				"hash": "6d3c740059264c9dbc343d7a051c892302135647",
+				"size": 1812
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_maushold.json": {
+				"hash": "4baf5562820c3d880c9a19a0c31ba7a3a1e1157f",
+				"size": 1134
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_pikachu.json": {
+				"hash": "cbbf0ea00e03f0736f65793e91ae2e167c5fcd66",
+				"size": 1083
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_piplup.json": {
+				"hash": "81d0ea0a6dac36c4391a801c3f313182188e0086",
+				"size": 1084
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_rockruff.json": {
+				"hash": "397549d16815ed26b18d5be6295a299f88f2641f",
+				"size": 1798
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_sinistea.json": {
+				"hash": "addba94b48eba5fc1108012c8226ef2cb77aad89",
+				"size": 1114
+			},
+			"assets/cobblemon/bedrock/pokemon/resolvers/cc_zima/20_wooper.json": {
+				"hash": "9a63591b96c34c988422862ba65748baaa41ef93",
+				"size": 1084
+			},
 			"assets/cobblemon/bedrock/pokemon/resolvers/fraxure_dragon/2_fraxure_dragon.json": {
 				"hash": "6a400bccd3b2a35d85c58825db8b4c03ee7f57b4",
 				"size": 1795
@@ -779,6 +919,14 @@
 			"assets/cobblemon/bedrock/pokemon/resolvers/sun/8_tyranitar_sun.json": {
 				"hash": "c7c2ea6288dd799f0de7523d88ba0dda10978101",
 				"size": 1701
+			},
+			"assets/cobblemon/models/item/level_rod.json": {
+				"hash": "cdc05ef6679f82f028ae91b6543ab5d139fe99df",
+				"size": 841
+			},
+			"assets/cobblemon/models/item/master_rod.json": {
+				"hash": "a368848fc111a5d891b4243479eaaccc2ab2ee30",
+				"size": 521
 			},
 			"assets/cobblemon/sounds/pokemon/blazikenchica/blazikenchica_arm.ogg": {
 				"hash": "ac1f2ca983c7b681653ec95e982c27c473873342",
@@ -1351,6 +1499,110 @@
 			"assets/cobblemon/textures/pokemon/axew_dragon/axew_dragon_shiny_emissive.png": {
 				"hash": "bc03b46338f9ecd6a903c15ccbaf4d05bdb5498c",
 				"size": 972
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/eevee_christmas.png": {
+				"hash": "51d0396d91b5262e65f51f89caeda18d3b603c1e",
+				"size": 4522
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/eevee_christmas_shiny.png": {
+				"hash": "36e4efb027ee321b085e44384f51b0aa0c7b9257",
+				"size": 4618
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/falinks_christmas.png": {
+				"hash": "5d32d701e23f39d1795885ba985ecebfc3668a52",
+				"size": 8953
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/falinks_christmas_shiny.png": {
+				"hash": "8c33a9feefe143b1be9db53e283665fc25c48e4e",
+				"size": 10448
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/goomy_christmas.png": {
+				"hash": "e520af89a157f40f6c42e405a9578a487a063a7c",
+				"size": 2063
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/goomy_christmas_shiny.png": {
+				"hash": "41bd68cbd12fc47b00c888f09e797e1ee2215865",
+				"size": 2465
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/klefki_christmas.png": {
+				"hash": "8b33dcd9ca6551c0c0d82058bd1b9b791f5d3d4c",
+				"size": 4458
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/klefki_christmas_emissive.png": {
+				"hash": "756b9bcf786354ff8580063f00967ed1806b1a3e",
+				"size": 727
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/klefki_christmas_emissive_shiny.png": {
+				"hash": "a7844f5f493d3e80ab6329c7b0523e8d769703bb",
+				"size": 811
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/klefki_christmas_shiny.png": {
+				"hash": "e571b89bd64336221071fdbd993cb2d6b3ca0618",
+				"size": 4484
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/maushold_christmas.png": {
+				"hash": "3fb176a51f2b20b98569ea5fff8a97f5f142ff15",
+				"size": 2556
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/maushold_christmas_shiny.png": {
+				"hash": "89e594fab1c583a15091090c47166ae56ba7fd9e",
+				"size": 2431
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/pikachu_snowday.png": {
+				"hash": "fd2d3cf5fe2c96ea56a9f2f8388ca6cce589f41c",
+				"size": 7449
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/pikachu_snowday_emissive.png": {
+				"hash": "e3689544923439ec74fa42c8f029e0ac143ff85b",
+				"size": 535
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/pikachu_snowday_emissive_shiny.png": {
+				"hash": "e3689544923439ec74fa42c8f029e0ac143ff85b",
+				"size": 535
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/pikachu_snowday_shiny.png": {
+				"hash": "91df5a6175300f22a8d58723f08e55486febe55f",
+				"size": 6794
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/piplup_christmas.png": {
+				"hash": "d1d543eb2cad38c9d05cbcfc14e13dcaf165971d",
+				"size": 3030
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/piplup_christmas_shiny.png": {
+				"hash": "f927d28bc464bca0c37c9d757109a8d0294b1310",
+				"size": 3075
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/rockruff_christmas.png": {
+				"hash": "5327a854b803695b617cf1ed861a4df800056bb0",
+				"size": 3626
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/rockruff_christmas_emissive.png": {
+				"hash": "9fc196c143eca325fa1a009bba7978baac9d55a6",
+				"size": 337
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/rockruff_christmas_emissive_shiny.png": {
+				"hash": "4d3b7fc169949fb95cc69a37b0809020e07be317",
+				"size": 335
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/rockruff_christmas_shiny.png": {
+				"hash": "9df691bb4873266e3b3f53e777cc0f212003a19b",
+				"size": 4324
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/sinistea_christmas.png": {
+				"hash": "1ac8fca84e7aeba4a3701d0ee8bf63e451b7f17f",
+				"size": 3692
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/sinistea_christmas_shiny.png": {
+				"hash": "fe2fa6184924e14da6e4a46cbb8b1d5c355d4024",
+				"size": 3758
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/wooper_christmas.png": {
+				"hash": "52c792c4c0866172cf230ff7b2ea85299c6d7a09",
+				"size": 1904
+			},
+			"assets/cobblemon/textures/pokemon/cc_zima/wooper_christmas_shiny.png": {
+				"hash": "886694d8d8498f07d99e9ce9bfe4aed1d9b0e748",
+				"size": 2196
 			},
 			"assets/cobblemon/textures/pokemon/ceruledge_sugar/ceruledge_emissive_sugar_1.png": {
 				"hash": "b47ed14f431b146231519ae46c564523efde439b",
@@ -2429,16 +2681,24 @@
 				"size": 355
 			},
 			"assets/minecraft/font/default.json": {
-				"hash": "3d2cbc39a3ee9a7c2fef88d4cf081e3c53cd900a",
-				"size": 19451
+				"hash": "c047d3e4b16c331693dd3bde9654d8641feee160",
+				"size": 19665
 			},
 			"assets/minecraft/font/uniform.json": {
-				"hash": "3d2cbc39a3ee9a7c2fef88d4cf081e3c53cd900a",
-				"size": 19451
+				"hash": "c047d3e4b16c331693dd3bde9654d8641feee160",
+				"size": 19665
+			},
+			"assets/minecraft/models/item/paper.json": {
+				"hash": "ce456d4077a3a681686c6d699a3fad8e91af9189",
+				"size": 661
 			},
 			"assets/rangi/textures/font/admin.png": {
 				"hash": "1e9f3fcb88328ae6f785c9941f666fce8f8846e9",
 				"size": 4248
+			},
+			"assets/rangi/textures/font/balwan.png": {
+				"hash": "5ef62e2be25e30f341716c7d664ca84b38463224",
+				"size": 4409
 			},
 			"assets/rangi/textures/font/duszek.png": {
 				"hash": "ce5d6da6577e898ff2a6f1c6a853b715c92c8044",
@@ -2447,6 +2707,10 @@
 			"assets/rangi/textures/font/gracz.png": {
 				"hash": "efcf55576b56a5d0ca5cdacd25b429ece38ca922",
 				"size": 4011
+			},
+			"assets/rangi/textures/font/grinch.png": {
+				"hash": "c371c564110c686bbb1c213de51d25cd1ad96d33",
+				"size": 3237
 			},
 			"assets/rangi/textures/font/helper.png": {
 				"hash": "d5657416a5668dfd40fd515fc1fc22d70e1b0e5b",
@@ -2573,12 +2837,12 @@
 				"size": 4044
 			},
 			"assets/skiny/lang/en_us.json": {
-				"hash": "ce75caa890bb37bbc375480af4c5190907cf1ab2",
-				"size": 8152
+				"hash": "1ffeb21b0bde08bac146520433c2ce0bb6028f72",
+				"size": 9639
 			},
 			"assets/skiny/lang/pl_pl.json": {
-				"hash": "ce75caa890bb37bbc375480af4c5190907cf1ab2",
-				"size": 8152
+				"hash": "1ffeb21b0bde08bac146520433c2ce0bb6028f72",
+				"size": 9639
 			},
 			"assets/waluta/textures/font/cobblecoins.png": {
 				"hash": "c666943cade2a7ad83ca05938cbd8438ef1b476f",
@@ -2589,8 +2853,8 @@
 				"size": 339
 			},
 			"assets/waluta/textures/font/eventcoins.png": {
-				"hash": "8fb6fcf35769e33ba94da5025961a5319574d90f",
-				"size": 472
+				"hash": "f8f4544220572213eafafb1c70c7702cf5ba2e6f",
+				"size": 1139
 			},
 			"data/cobblemon/species_features/cc_dragon.json": {
 				"hash": "7d92395884b5bc67c4b28be78c3d186e61698e23",

@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:goomy",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:goomy",
+      "model": "cobblemon:goomy_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/goomy_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:goomy_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/goomy_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:goomy"
+    },
+    {
+      "aspects": [
+        "goomy-cc_zima"
+      ],
+      "poser": "cobblemon:goomy",
+      "model": "cobblemon:goomy_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/goomy_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "goomy-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:goomy_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/goomy_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:goomy"
+    }
+  ]
+}

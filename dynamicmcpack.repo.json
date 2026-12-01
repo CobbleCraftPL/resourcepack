@@ -1,11 +1,11 @@
 {
 	"formatVersion": 1,
-	"build": 32,
+	"build": 33,
 	"name": "CobbleCraft",
 	"contents": [
 		{
 			"url": "cobblecraft/content.json",
-			"hash": "c56f84ec1af80fed71a0d4217ae0b640d04ad3bf",
+			"hash": "6d135fc1fce790943b32fbeb45cb413b06ff2fb2",
 			"id": "cobblecraft",
 			"required": true
 		}

@@ -1,0 +1,40 @@
+{
+  "parent": "item/handheld_rod",
+  "textures": {
+    "layer0": "cobblemon:item/fishing/level_rod"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "cast": 1
+      },
+      "model": "cobblemon:item/level_rod_cast"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7301
+      },
+      "model": "cobblecraft:item/skiny_wedek/cukierkowy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7301,
+        "cast": 1
+      },
+      "model": "cobblecraft:item/skiny_wedek/cukierkowy_cast"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7302
+      },
+      "model": "cobblecraft:item/skiny_wedek/prestizowy_cukierkowy"
+    },
+    {
+      "predicate": {
+        "custom_model_data": 7302,
+        "cast": 1
+      },
+      "model": "cobblecraft:item/skiny_wedek/prestizowy_cukierkowy_cast"
+    }
+  ]
+}

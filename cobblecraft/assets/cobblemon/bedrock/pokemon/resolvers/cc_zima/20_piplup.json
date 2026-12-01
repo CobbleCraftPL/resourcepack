@@ -1,0 +1,44 @@
+{
+  "species": "cobblemon:piplup",
+  "order": 20,
+  "variations": [
+    {
+      "aspects": [
+        "cc_zima"
+      ],
+      "poser": "cobblemon:piplup",
+      "model": "cobblemon:piplup_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/piplup_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:piplup_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/piplup_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:piplup"
+    },
+    {
+      "aspects": [
+        "piplup-cc_zima"
+      ],
+      "poser": "cobblemon:piplup",
+      "model": "cobblemon:piplup_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/piplup_christmas.png",
+      "layers": []
+    },
+    {
+      "aspects": [
+        "piplup-cc_zima",
+        "shiny"
+      ],
+      "model": "cobblemon:piplup_christmas.geo",
+      "texture": "cobblemon:textures/pokemon/cc_zima/piplup_christmas_shiny.png",
+      "layers": [],
+      "poser": "cobblemon:piplup"
+    }
+  ]
+}
