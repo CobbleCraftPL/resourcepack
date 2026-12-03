@@ -1,0 +1,13 @@
+{
+    "name": "cobblecraft_zima:grinch_boss",
+    "order": 0,
+    "variations": [
+        {
+            "aspects": [],
+            "poser": "cobblemon:standard",
+            "model": "cobblemon:alex.geo",
+            "texture": "cobblecraft_zima:textures/npcs/grinch_boss.png",
+            "layers": []
+        }
+    ]
+}

@@ -1,14 +1,14 @@
 {
   "current": {
-    "build": 29,
+    "build": 34,
     "known_contents": {
       "cobblecraft": {
         "url": "cobblecraft/content.json",
-        "hash": "800da88a2ab131a937a2413614838850f80de829",
+        "hash": "6ae549d232dcd41c5262ffd61b24092b92637448",
         "required": true
       }
     },
-    "latest_updated": 1794043295
+    "latest_updated": 1796153886
   },
   "remote": {
     "type": "dynamic_repo",

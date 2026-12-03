@@ -13,7 +13,7 @@
 				"size": 571
 			},
 			"dynamicmcpack.json": {
-				"hash": "7b410ec09dfe891f0ee3a9ff33581116d89537d9",
+				"hash": "328f48e26523f489221ada7e18e50b02a0213293",
 				"size": 440
 			},
 			"LICENSE-biggdr.txt": {
@@ -108,6 +108,10 @@
 				"hash": "cd848acd1201097cb7c8c2ac6299b196dedd7a82",
 				"size": 311
 			},
+			"assets/cobblecraft_zima/bedrock/npcs/variations/grinch_boss.json": {
+				"hash": "521227de3f0f89e8b932d26a3e4db54cd123f092",
+				"size": 320
+			},
 			"assets/cobblecraft_zima/textures/npcs/etap_2.png": {
 				"hash": "2e63e96503560722eea5370a2b6e511b6af7c356",
 				"size": 3415
@@ -115,6 +119,10 @@
 			"assets/cobblecraft_zima/textures/npcs/etap_3.png": {
 				"hash": "1155c6d61237727fe02093840ae771f78c70cd20",
 				"size": 1004
+			},
+			"assets/cobblecraft_zima/textures/npcs/grinch_boss.png": {
+				"hash": "e1cd06492ad4e91a35e83517a5965090d780f677",
+				"size": 2404
 			},
 			"assets/cobblefishing/font/minigame.json": {
 				"hash": "d6b9fbacd26553a7511c75cf042b9115a7c79c9f",
